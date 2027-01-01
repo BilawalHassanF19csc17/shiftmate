@@ -11,6 +11,15 @@ tools are installed:
 - Visual Studio Code or another code editor
 - NVM (recommended)
 
+## Clone the Repository
+
+Clone the ShiftMate repository to your local machine.
+
+```bash
+git clone https://github.com/BilawalHassanF19csc17/shiftmate.git
+cd shiftmate
+```
+
 ## Development Environment
 
 ShiftMate uses Node.js for JavaScript execution
