@@ -19,6 +19,8 @@ Clone the ShiftMate repository to your local machine.
 git clone https://github.com/BilawalHassanF19csc17/shiftmate.git
 cd shiftmate
 ```
+- frontend/ - Planned directory for the user interface and client-side logic.
+- backend/ - Planned directory for server-side logic and APIs.
 
 ## Development Environment
 
